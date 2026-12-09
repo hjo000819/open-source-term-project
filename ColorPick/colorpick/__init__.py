@@ -1,1 +1,1 @@
-"""ColorPick image palette extraction utilities."""
+"""ColorPick image palette extraction utilities (OpenCV / HSV)."""
