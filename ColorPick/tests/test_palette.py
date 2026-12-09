@@ -1,3 +1,4 @@
+# ColorPick palette extraction regression tests
 import unittest
 from PIL import Image
 from colorpick.palette import extract_palette, palette_png, extract_all_color_groups
