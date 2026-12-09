@@ -1,9 +1,9 @@
 # 🎨 ColorPick — Image Color Palette Extractor
 
-ColorPick은 이미지에서 색상 팔레트를 추출하는 Python 오픈소스 프로젝트입니다. OpenCV의 K-Means와 HSV 기반 색상 그룹 분석을 사용합니다.
+ColorPick은 이미지에서 색상 팔레트를 추출하는 Python 오픈소스 프로젝트. OpenCV의 K-Means와 HSV 기반 색상 그룹 분석을 사용.
 
 ## 개발자
-- 조현주
+- 202534985 조현주
 
 ## 주요 기능
 - JPG, PNG, WebP 이미지 업로드
