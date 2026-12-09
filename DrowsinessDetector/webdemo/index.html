@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DrowsinessDetector 웹 데모</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <h1>DrowsinessDetector <small>웹 데모</small></h1>
+    </div>
+    <p class="hint">설치 없이 브라우저에서 눈 감김(EAR)과 고개 숙임을 감지합니다.</p>
+  </header>
+
+  <main class="layout">
+    <section class="stage">
+      <div class="video-wrap" id="videoWrap">
+        <video id="video" playsinline muted></video>
+        <canvas id="canvas" width="960" height="720"></canvas>
+        <div class="flash" id="flash"></div>
+        <div class="banner" id="banner">졸음 감지! 일어나세요</div>
+        <div class="stage-note" id="stageNote">카메라를 켜거나 데모를 실행하세요</div>
+      </div>
+
+      <div class="controls">
+        <button id="btnCamera" class="primary">카메라 시작</button>
+        <button id="btnDemo">데모 실행</button>
+        <button id="btnCalibrate" disabled>정면 보정 (C)</button>
+        <button id="btnSound" aria-pressed="true">소리 켜짐</button>
+        <button id="btnCsv" disabled>CSV 저장</button>
+        <button id="btnStop" disabled>중지</button>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <div class="status" id="statusCard">
+        <span class="status-label" id="statusLabel">대기</span>
+        <span class="status-risk" id="statusRisk">위험도 0</span>
+        <div class="riskbar"><div class="riskbar-fill" id="riskFill"></div></div>
+      </div>
+
+      <div class="metrics">
+        <div class="metric">
+          <span class="metric-name">EAR</span>
+          <span class="metric-value" id="valEar">-</span>
+          <span class="metric-sub">눈 감김 <b id="valClosed">0.0</b>초</span>
+        </div>
+        <div class="metric">
+          <span class="metric-name">PERCLOS</span>
+          <span class="metric-value" id="valPerclos">0.0%</span>
+          <span class="metric-sub">최근 60초 기준</span>
+        </div>
+        <div class="metric">
+          <span class="metric-name">고개 숙임</span>
+          <span class="metric-value" id="valPitch">-</span>
+          <span class="metric-sub">숙임 지속 <b id="valHead">0.0</b>초</span>
+        </div>
+        <div class="metric">
+          <span class="metric-name">좌우 / 기울기</span>
+          <span class="metric-value" id="valYawRoll">- / -</span>
+          <span class="metric-sub">yaw / roll</span>
+        </div>
+      </div>
+
+      <div class="signals">
+        <span>감지 신호</span>
+        <strong id="valSignals">-</strong>
+        <span>경고</span>
+        <strong id="valAlerts">0회</strong>
+      </div>
+
+      <div class="calib" id="calibBox">정면 보정: 대기</div>
+
+      <p class="cdn-note">
+        실행에 필요한 파일은 CDN에서 받아옵니다:
+        <code>@mediapipe/tasks-vision</code> (jsDelivr),
+        얼굴 모델 <code>face_landmarker.task</code> (Google 저장소).
+        인터넷 연결이 필요합니다.
+      </p>
+    </aside>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

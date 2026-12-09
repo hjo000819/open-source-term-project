@@ -1,0 +1,20 @@
+# DrowsinessDetector 실행/개발에 필요한 패키지
+# Python 3.10 ~ 3.12에서 동작 확인 (개발·검증 환경: Python 3.12.16)
+
+# 얼굴 랜드마크 검출 (기본 검출기)
+mediapipe==0.10.21
+
+# 영상 입출력, Haar 대체 검출기, solvePnP 머리 자세 계산
+opencv-contrib-python==4.11.0.86
+
+# 수치 계산
+numpy==1.26.4
+
+# 설정 파일(config.yaml) 로딩
+PyYAML==6.0.4
+
+# 화면 오버레이의 한글 표시
+pillow==13.0.0
+
+# 테스트
+pytest==9.2.0

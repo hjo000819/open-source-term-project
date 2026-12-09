@@ -1,0 +1,38 @@
+# DrowsinessDetector 기본 설정
+# 값의 의미는 README의 '설정' 절을 참고하세요.
+
+# --- 눈 감김 (EAR) ---
+ear_threshold: 0.21          # 이 값보다 EAR이 작으면 눈을 감은 것으로 본다
+eye_suspect_seconds: 0.4     # 눈 감김이 이 이상 이어지면 '졸음 의심'
+eye_drowsy_seconds: 1.5      # 눈 감김이 이 이상 이어지면 '졸음' 경고
+
+# --- PERCLOS (최근 구간에서 눈을 감고 있던 비율) ---
+perclos_window_seconds: 60.0
+perclos_min_seconds: 5.0
+perclos_suspect: 20.0
+perclos_drowsy: 35.0
+
+# --- 고개 숙임 (머리 자세) ---
+head_pitch_threshold: 20.0   # 정면 기준 아래로 이 각도 이상 숙이면 후보
+head_duration: 1.5           # 숙인 상태가 이 시간 이상 이어지면 경고
+head_suspect_ratio: 0.7
+pitch_smoothing: 0.35        # 각도 평활 계수 (0<α<=1)
+pitch_offset: null           # 정면 보정값. null이면 시작할 때 자동 계산
+auto_calibrate_seconds: 1.5
+
+# --- 경고 ---
+alarm_enabled: true
+alarm_cooldown_seconds: 3.0
+flash_seconds: 0.8
+
+# --- 입력 ---
+camera_index: 0
+frame_width: 960
+frame_height: 720
+mirror: true
+detector: mediapipe          # mediapipe(기본) | haar(대체)
+min_detection_confidence: 0.5
+
+# --- 기록 ---
+log_dir: logs
+log_every_n_frames: 1
