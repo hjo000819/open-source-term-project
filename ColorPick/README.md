@@ -33,7 +33,6 @@ K-Means 모드는 이미지를 최대 320px로 축소한 뒤 RGB 픽셀을 군�
 - `colorpick/palette.py`: 색상 추출 및 팔레트 PNG 생성
 - `tests/test_palette.py`: 단위 테스트
 - `requirements.txt`: 설치 패키지와 버전
-- `examples/`: 시연 이미지 (추가 예정)
 
 ## 패키지
 - Streamlit 1.41.1
