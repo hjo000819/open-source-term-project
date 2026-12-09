@@ -5,6 +5,14 @@ ColorPick은 이미지에서 색상 팔레트를 추출하는 Python 오픈소�
 ## 개발자
 - 202534985 조현주
 
+## 실행 화면
+
+### 초기 화면
+![ColorPick 초기 화면](PNG/main.png)
+
+### 색상 추출 결과
+![ColorPick 분석 결과](PNG/result.png)
+
 ## 주요 기능
 - JPG, PNG, WebP 이미지 업로드
 - K-Means 대표 색상 2~10개 추출
