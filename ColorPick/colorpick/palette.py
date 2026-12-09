@@ -1,4 +1,4 @@
-"""Dominant colors using OpenCV k-means clustering."""
+"""Extract dominant colors using OpenCV K-Means and HSV grouping."""
 from __future__ import annotations
 import io
 import numpy as np
