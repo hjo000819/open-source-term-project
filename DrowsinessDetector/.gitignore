@@ -1,3 +1,25 @@
+# 가상환경
 .venv/
+venv/
+env/
+
+# 파이썬 캐시
 __pycache__/
-*.pyc
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 세션 기록(CSV)과 스냅샷 — 개인 영상/측정 기록은 저장소에 올리지 않는다
+logs/
+session_*.csv
+session_*_summary.txt
+*.csv
+
+# 편집기·OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 실행 중 생기는 임시 파일
+*.wav
