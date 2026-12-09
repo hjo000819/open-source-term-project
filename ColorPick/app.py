@@ -1,4 +1,8 @@
-"""ColorPick Streamlit interface."""
+"""ColorPick Streamlit interface.
+
+프로젝트: 이미지 색상 팔레트 추출기
+개발자: 조현주
+"""
 import csv
 import io
 import streamlit as st
