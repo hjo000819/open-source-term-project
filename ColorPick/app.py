@@ -3,6 +3,7 @@
 프로젝트: 이미지 색상 팔레트 추출기
 개발자: 조현주
 """
+# CSV 내보내기 및 팔레트 이미지 저장 기능
 import csv
 import io
 import streamlit as st
