@@ -17,7 +17,10 @@ def read_image(path):
         raise ValueError("입력 파일은 JPG 또는 PNG여야 합니다.")
 
     data = path.read_bytes()
-    image = cv2.imdecode(np.frombuffer(data, dtype=np.uint8), cv2.IMREAD_COLOR) if data else None
+    if not data:
+        raise ValueError(f"빈 이미지 파일입니다. ({path})")
+
+    image = cv2.imdecode(np.frombuffer(data, dtype=np.uint8), cv2.IMREAD_COLOR)
     if image is None:
         raise ValueError(f"이미지를 읽을 수 없습니다. 파일을 확인하세요. ({path})")
     return image

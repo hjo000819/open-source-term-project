@@ -11,4 +11,9 @@ def blur(image):
     return cv2.GaussianBlur(image, (15, 15), 0)
 
 
-FILTERS = {"grayscale": grayscale, "blur": blur}
+def edges(image):
+    smoothed = cv2.GaussianBlur(grayscale(image), (5, 5), 0)
+    return cv2.Canny(smoothed, 50, 150)
+
+
+FILTERS = {"grayscale": grayscale, "blur": blur, "edges": edges}
