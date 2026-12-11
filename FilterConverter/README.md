@@ -4,7 +4,7 @@
 
 JPG나 PNG 사진에 필터를 적용하고 새 이미지로 저장하는 프로그램입니다. 터미널에서 사진 경로, 필터 이름, 저장 경로를 지정해 실행합니다.
 
-![같은 그림의 원본, 흑백, 블러, 윤곽선 변환 결과](docs/filter-demo.png)
+![단풍 사진의 원본과 흑백, 블러, 윤곽선 변환 결과](docs/filter-demo.png)
 
 | 필터 | 결과 |
 | --- | --- |
@@ -38,4 +38,4 @@ python main.py docs/sample.png --filter edges --output edges.png
 - [OpenCV 이미지 필터링 문서](https://docs.opencv.org/4.10.0/d4/d13/tutorial_py_filtering.html)
 - [OpenCV Canny 윤곽선 검출 문서](https://docs.opencv.org/4.10.0/da/d22/tutorial_py_canny.html)
 
-데모에는 프로젝트에 포함된 예제 그림을 사용했습니다. 코드는 [MIT 라이선스](LICENSE)로 배포합니다.
+데모는 예제 사진(`docs/sample.png`)을 변환한 결과입니다. 코드는 [MIT 라이선스](LICENSE)로 배포합니다.
